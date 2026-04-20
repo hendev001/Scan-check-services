@@ -1,2 +1,13 @@
 This document is intent to set code best practices for number of applications written in different programming languages.
 1. the best pattern resolves workflow among developer and enable better accessibility.
+
+
+React apps (especially from Create React App) generate thousands of files in:
+node_modules/ (dependencies)
+build/ (compiled output)
+These should never be pushed to GitHub — only your source code should.
+
+ We can fix it by using the following command.
+-- git reset
+-- git add .
+-- git commit -m "Clean commit"
